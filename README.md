@@ -1,105 +1,81 @@
-# Hi, I'm Ashwin Raj 👋
+# 👋 Hi, I'm Ashwin Raj
 
-### Full-Stack .NET Developer | ASP.NET Core | C# | Angular | SQL Server
+### Full-Stack .NET Developer | C# | ASP.NET Core | Angular | SQL Server
 
-I'm a Full-Stack .NET Developer with **4+ years of experience** building, developing, deploying, and supporting enterprise web applications.
+Building reliable, scalable, and user-friendly web applications.
 
-I enjoy developing scalable backend solutions, REST APIs, database-driven applications, and responsive user interfaces.
+I'm a software developer with **4+ years of experience** in application development, backend engineering, database management, and production support.
 
-- 💻 Experienced in ASP.NET Core, MVC, C#, and Web API.
-- 🗄️ Strong foundation in SQL Server, LINQ, and Entity Framework Core.
-- 🌐 Working knowledge of Angular, TypeScript, JavaScript, HTML, and CSS.
-- 🔧 Experience in application development, debugging, production support, and troubleshooting.
-- 🤝 Familiar with Agile methodology, Git, Postman, and IIS deployment.
-- 🚀 Interested in learning cloud technologies, Docker, Kubernetes, and microservices.
+I enjoy solving real-world problems through clean code, efficient APIs, and modern web technologies.
 
 ---
 
-## 🛠️ Technical Skills
+### 👨‍💻 About Me
 
-**Backend**
-- C#
-- ASP.NET Core
-- ASP.NET MVC
-- Web API
-- Entity Framework Core
-- LINQ
-- ADO.NET
+- 🔹 Experienced in developing applications using C# and ASP.NET Core.
+- 🔹 Hands-on experience with ASP.NET MVC and Web API.
+- 🔹 Working knowledge of Angular and TypeScript.
+- 🔹 Experienced in SQL Server, LINQ, and Entity Framework Core.
+- 🔹 Experience in debugging, troubleshooting, and resolving production issues.
+- 🔹 Interested in cloud computing, microservices, and DevOps technologies.
+- 🔹 Always exploring new technologies and improving my development skills.
 
-**Frontend**
-- Angular
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-- Bootstrap
-- jQuery
+---
+
+### 💻 Tech Stack
+
+**Languages & Frameworks**
+
+`C#` `ASP.NET Core` `ASP.NET MVC` `Web API` `Angular` `JavaScript` `TypeScript`
 
 **Database**
-- Microsoft SQL Server
-- SQL Queries
-- Stored Procedures
-- Joins
-- Views
 
-**Tools & Technologies**
-- Visual Studio
-- VS Code
-- Git & GitHub
-- Postman
-- SQL Server Management Studio
-- IIS
-- Firebase
+`SQL Server` `Entity Framework Core` `ADO.NET` `LINQ`
 
-**Currently Learning**
-- Docker
-- Kubernetes
-- AWS
-- Microservices Architecture
+**Frontend**
+
+`HTML5` `CSS3` `Bootstrap` `jQuery`
+
+**Tools & Platforms**
+
+`Visual Studio` `VS Code` `Git` `GitHub` `Postman` `SSMS` `IIS` `Firebase`
+
+**Learning**
+
+`Docker` `Kubernetes` `AWS` `Microservices`
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 My Projects
 
-### 1. FitDue – Gym Management Application
-- Gym membership management.
-- Fee reminders and pending payment tracking.
-- Admin dashboard with revenue statistics.
+| Project | Description | Technologies |
+|---|---|---|
+| FitDue | Gym Management Application | Angular, Firebase, ASP.NET Core API |
+| Smart Online Examination | Online exam and result management | Angular, Firebase |
+| Portfolio Website | Personal developer portfolio | HTML, CSS, JavaScript |
 
-**Technologies:** Angular, Firebase, ASP.NET Core Web API.
+🔗 **[Explore My Projects](https://github.com/AshwinRaj007?tab=repositories)**
 
-🔗 [Live Application](https://fitdue-gym-app.web.app/)
-
-### 2. Smart Online Examination Portal
-- Student login and examination management.
-- Timer-based online examinations.
-- Automatic evaluation and result management.
-
-**Technologies:** Angular, Firebase.
-
-🔗 [Live Application](https://smartonlineexam-d47c2.web.app/)
-
-### 3. Portfolio Website
-My personal portfolio showcasing my development skills and projects.
-
-🔗 [Visit Portfolio](https://ashwinraj007.github.io/PortFolio/)
+🌐 **[Visit My Portfolio](https://ashwinraj007.github.io/PortFolio/)**
 
 ---
 
-## 📊 GitHub Profile
+### 📈 My Development Journey
 
-🔗 [GitHub Repositories](https://github.com/AshwinRaj007?tab=repositories)
-
----
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [Ashwin Raj](https://www.linkedin.com/in/ashwin-m-p-836341166/)
-- **GitHub:** [AshwinRaj007](https://github.com/AshwinRaj007)
-- **Portfolio:** [My Portfolio](https://ashwinraj007.github.io/PortFolio/)
+- Building real-world web applications.
+- Improving backend architecture and API development.
+- Strengthening Angular frontend development.
+- Exploring cloud deployment and containerization.
+- Practicing problem-solving and clean coding.
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+### 🤝 Let's Connect
 
-*Always learning, building, and improving as a developer.*
+- 💼 LinkedIn: https://www.linkedin.com/in/ashwin-m-p-836341166/
+- 💻 GitHub: https://github.com/AshwinRaj007
+- 🌐 Portfolio: https://ashwinraj007.github.io/PortFolio/
+
+---
+
+**"Code. Learn. Build. Improve. Repeat."** 🚀
